@@ -1,0 +1,40 @@
+[
+    [
+        {
+            "mainQuiz": {
+                "Answers": [ "France", "Britain", "Germany" ],
+                "MainQuestion": "Where is Paris",
+                "StrictAnswer": false,
+                "TrueAnswers": [ "France" ]
+            }
+        },
+        {
+            "mainQuiz": {
+                "Answers": [ "Europe", "South Asia", "North America" ],
+                "MainQuestion": "Where is USA",
+                "StrictAnswer": false,
+                "TrueAnswers": [ "North America" ]
+            }
+        }
+    ],
+    [
+        {
+            "mainQuiz": {
+                "Answers": [ "Tank", "Truck", "Boat" ],
+                "MainQuestion": "What vehicles land soldiers used in ww2?",
+                "StrictAnswer": true,
+                "TrueAnswers": [ "Tank", "Truck" ]
+            }
+        }
+    ],
+    [
+        {
+            "mainQuiz": {
+                "Answers": [ "TrueAnswer", "Answer1", "Answer2", "Answer3" ],
+                "MainQuestion": "QuestionTemplate",
+                "StrictAnswer": false,
+                "TrueAnswers": [ "TrueAnswer" ]
+            }
+        }
+    ]
+]
